@@ -208,7 +208,7 @@ About these verses: The bull is slaughtered, Aaron's sons the priests dash its b
 5 The bull is slaughtered before the Eternal, and Aaron's sons, the priests, offer the blood, dashing it against all sides of the altar at the entrance of the Tent of Meeting.
 6 The burnt offering is skinned and cut into pieces.
 
-**Maftir:** Lucy
+**Maftir:** Lucy says the Torah blessings and chants verses 5 and 6 again, then chants the Haftarah. [Shabbat Zachor traditionally reads Deuteronomy 25:17 to 19 as maftir; confirm with Miranda.]
 
 [Hebrew of each pair of verses is in the doc and liturgy.md. Translation is a plain rendering for review; replace with Miranda's preferred translation if she has one.]
 
@@ -222,7 +222,7 @@ About these verses: The bull is slaughtered, Aaron's sons the priests dash its b
 
 ### Blessings After the Haftarah
 
-[From Lucy's sheet (Sidur/IMG_0510), which shows paragraphs 1 to 3. Check whether her sheet continues with more paragraphs.]
+[From Lucy's sheets (Sidur/IMG_0510 for paragraphs 1 to 3, IMG_0512 for paragraphs 4 to 6). Hebrew, transliteration, and translation in liturgy.md]
 
 ### Returning the Torah
 

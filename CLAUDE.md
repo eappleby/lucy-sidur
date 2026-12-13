@@ -9,7 +9,7 @@ Project: a sidur (prayer book) for Lucy's bat mitzvah, March 20, 2027 at 390 Soc
 - `liturgy.md` holds the Hebrew, transliteration, and English set in the Google Doc, with the source and wording choices behind them.
 - `archive/` holds superseded drafts; do not edit.
 - `notes.md` is the canonical record. Each section lists what Natalie's sidur had and what Lucy dictated.
-- `Sidur/*.heic` are photos of Natalie's sidur and of Lucy's Torah and Haftarah sheets (IMG_0507 to IMG_0510); reference only, do not edit.
+- `Sidur/*.heic` are photos of Natalie's sidur and of Lucy's Torah and Haftarah sheets (IMG_0507 to IMG_0512); reference only, do not edit.
 - Stage directions in the doc (who leads or sings a prayer) go in an italic line under the heading, such as "Sung by Miranda".
 - `sources/` holds Lucy's own writing. It is in her voice, so it can be quoted and used to calibrate tone.
 

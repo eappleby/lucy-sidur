@@ -310,7 +310,7 @@ Masoretic text from Sefaria, with vowels and without cantillation marks; matches
 
 ## Blessings After the Haftarah
 
-From Lucy's sheet (Sidur/IMG_0510), paragraphs 1 to 3.
+From Lucy's sheet (Sidur/IMG_0510), paragraphs 1 to 3; paragraphs 4 to 6 are at the end of this file.
 
 בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, צוּר כָּל הָעוֹלָמִים, צַדִּיק בְּכָל הַדּוֹרוֹת, הָאֵל הַנֶּאֱמָן הָאוֹמֵר וְעֹשֶׂה, הַמְדַבֵּר וּמְקַיֵּם, שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶדֶק.
 
@@ -329,3 +329,25 @@ Blessed are You, Adonai our God, Ruler of the universe, Rock of all worlds, righ
 You are faithful, Adonai our God, and Your words are faithful; not one of Your words comes back unfulfilled, for You are a faithful and compassionate God and Sovereign. Blessed are You, Adonai, the God who is faithful in all Your words.
 
 Have compassion on Zion, for it is the home of our life, and soon, in our days, bring help to those who are sad in spirit. Blessed are You, Adonai, who makes Zion happy with her children.
+
+## Blessings After the Haftarah, paragraphs 4 to 6
+
+From Lucy's second sheet (Sidur/IMG_0512); Hebrew checked against Siddur Ashkenaz on Sefaria.
+
+שַׂמְּחֵנוּ יְיָ אֱלֹהֵינוּ בְּאֵלִיָּהוּ הַנָּבִיא עַבְדֶּךָ, וּבְמַלְכוּת בֵּית דָּוִד מְשִׁיחֶךָ. בִּמְהֵרָה יָבֹא וְיָגֵל לִבֵּנוּ, עַל כִּסְאוֹ לֹא יֵשֵׁב זָר, וְלֹא יִנְחֲלוּ עוֹד אֲחֵרִים אֶת כְּבוֹדוֹ, כִּי בְשֵׁם קָדְשְׁךָ נִשְׁבַּעְתָּ לּוֹ שֶׁלֹּא יִכְבֶּה נֵרוֹ לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה יְיָ, מָגֵן דָּוִד.
+
+עַל הַתּוֹרָה, וְעַל הָעֲבוֹדָה, וְעַל הַנְּבִיאִים, וְעַל יוֹם הַשַּׁבָּת הַזֶּה, שֶׁנָּתַתָּ לָּנוּ יְיָ אֱלֹהֵינוּ, לִקְדֻשָּׁה וְלִמְנוּחָה, לְכָבוֹד וּלְתִפְאָרֶת.
+
+עַל הַכֹּל יְיָ אֱלֹהֵינוּ, אֲנַחְנוּ מוֹדִים לָךְ, וּמְבָרְכִים אוֹתָךְ, יִתְבָּרַךְ שִׁמְךָ בְּפִי כָּל חַי תָּמִיד לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה יְיָ, מְקַדֵּשׁ הַשַּׁבָּת.
+
+Sam'cheinu Adonai Eloheinu b'Eliyahu hanavi avdecha, uv'malchut beit David m'shichecha. Bimheirah yavo v'yagel libeinu, al kis'o lo yeisheiv zar, v'lo yinchalu od acheirim et k'vodo, ki v'shem kodsh'cha nishbata lo shelo yichbeh nero l'olam va'ed. Baruch atah Adonai, magein David.
+
+Al haTorah, v'al ha'avodah, v'al han'vi'im, v'al yom haShabbat hazeh, shenatata lanu Adonai Eloheinu, likdushah v'limnuchah, l'chavod ul'tifaret.
+
+Al hakol Adonai Eloheinu, anachnu modim lach, um'varchim otach, yitbarach shimcha b'fi kol chai tamid l'olam va'ed. Baruch atah Adonai, m'kadeish haShabbat.
+
+Make us joyful, Adonai our God, with Elijah the prophet, Your servant, and with the kingdom of the house of David, Your anointed. May he come soon and bring joy to our hearts. Let no stranger sit on his throne, and let no others take his glory, for by Your holy name You promised him that his light would never go out. Blessed are You, Adonai, Shield of David.
+
+For the Torah, for worship, for the prophets, and for this Shabbat day, which You, Adonai our God, have given us for holiness and rest, for honor and beauty:
+
+For all of this, Adonai our God, we thank You and bless You. May Your name be blessed by every living being, always and forever. Blessed are You, Adonai, who makes Shabbat holy.

@@ -381,3 +381,5 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Haftarah: add the blessing before (seven lines, from Lucy's sheet), the Haftarah (1 Samuel 15:1 to 4, Shabbat Zachor), and the blessings after.
 - Miranda sings Returning the Torah; Miranda sings Aleinu with everyone joining in; Miranda reads We Remember; Miranda leads the Kaddish with Lucy and everyone else.
 - We Remember: Pop Pop's mother is Carol Rogers.
+- Maftir line made clearer: Lucy says the Torah blessings, chants verses 5 and 6 again, then chants the Haftarah. Shabbat Zachor's traditional maftir is Deuteronomy 25:17 to 19; ask Miranda.
+- Blessings after the Haftarah: paragraphs 4 to 6 added from Lucy's second sheet (IMG_0512).
