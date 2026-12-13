@@ -372,3 +372,12 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
   - Volunteering vs fundraising: "I'd do both." If only one: "Probably spend time with dogs... because I enjoy spending time with dogs. And my mitzvah project is for dogs. I'd rather actually interact with dogs."
 - Synthesis idea: open with Essex (section 15) or Kiki, then the shelter dogs that get passed up, then what she's doing about it. The donation ask and QR code come once the shelter is chosen.
 - Status: in progress
+
+
+## Dad's comments in the Google Doc, 2026-12-13
+
+- Tallit: "This is my tallit." Lucy's tallit is Dad's; added "My tallit is my dad's." to her text, to confirm with Lucy.
+- Aliyot: parents first, then Shiri, Jon, and Natalie, then Safta and Saba. Annette and Michael Weinberg removed. Each aliyah is shown with its own verses, in service order.
+- Haftarah: add the blessing before (seven lines, from Lucy's sheet), the Haftarah (1 Samuel 15:1 to 4, Shabbat Zachor), and the blessings after.
+- Miranda sings Returning the Torah; Miranda sings Aleinu with everyone joining in; Miranda reads We Remember; Miranda leads the Kaddish with Lucy and everyone else.
+- We Remember: Pop Pop's mother is Carol Rogers.

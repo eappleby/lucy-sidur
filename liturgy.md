@@ -2,6 +2,8 @@
 
 Hebrew, transliteration, and English set in the Google Doc on 2026-12-13. Where a section lists only Hebrew, the transliteration and English are the ones already in `sidur-draft.md` and the doc.
 
+Dad's edits in the Google Doc (2026-12-13) trimmed some of this: V'ahavta keeps only the first paragraph, Kedushah keeps only the Kadosh line, Sim Shalom was cut (Oseh Shalom stays), Gadlu was cut from Shema, Echad, Gadlu, and the Mi Shebeirach pages were removed. The full texts below stay for reference.
+
 Sources and choices:
 
 - Hebrew prayer text checked word by word against the Metsudah siddur and Siddur Ashkenaz on Sefaria, adjusted to the Reform wording Natalie's sidur uses (Avot v'Imahot with the matriarchs, Gevurot with m'chayeih hakol). God's name is printed as יְיָ, as in Natalie's sidur.
@@ -9,7 +11,6 @@ Sources and choices:
 - Peace: the doc heading names Sim Shalom, so Sim Shalom is set here. Natalie's sidur used Shalom Rav instead; confirm with Miranda.
 - Leviticus 1:1 to 6: Masoretic text from Sefaria (Miqra according to the Masorah), with vowels and without cantillation marks.
 - English translations are plain renderings written for this sidur.
-- Mi Shebeirach for Healing is not set: Natalie's sidur uses Debbie Friedman's song, whose words are under copyright. Copy it from Natalie's p. 26 if the family wants it.
 
 ## Tallit
 
@@ -252,3 +253,79 @@ May the One who makes peace in the heavens make peace for us and for all Israel.
 סִימָן טוֹב וּמַזָּל טוֹב, וּמַזָּל טוֹב וְסִימָן טוֹב, יְהֵא לָנוּ, יְהֵא לָנוּ, וּלְכָל יִשְׂרָאֵל.
 
 A good sign and good luck, good luck and a good sign, may it be for us and for all Israel.
+
+## Blessing Before the Haftarah
+
+From Lucy's sheet (Sidur/IMG_0508), in its seven lines.
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם,
+
+אֲשֶׁר בָּחַר בִּנְבִיאִים טוֹבִים,
+
+וְרָצָה בְדִבְרֵיהֶם הַנֶּאֱמָרִים בֶּאֱמֶת,
+
+בָּרוּךְ אַתָּה יְיָ,
+
+הַבּוֹחֵר בַּתּוֹרָה וּבְמֹשֶׁה עַבְדּוֹ,
+
+וּבְיִשְׂרָאֵל עַמּוֹ,
+
+וּבִנְבִיאֵי הָאֱמֶת וָצֶדֶק.
+
+Baruch atah Adonai, Eloheinu melech ha'olam,
+
+asher bachar binvi'im tovim,
+
+v'ratzah v'divreihem hane'emarim be'emet.
+
+Baruch atah Adonai,
+
+habocher baTorah uv'Moshe avdo,
+
+uv'Yisrael amo,
+
+uvinvi'ei ha'emet vatzedek.
+
+Blessed are You, Adonai our God, Ruler of the universe, who chose good prophets and was pleased with their words, spoken in truth. Blessed are You, Adonai, who chooses the Torah, Moses Your servant, Israel Your people, and prophets of truth and justice.
+
+## Haftarah: 1 Samuel 15:1 to 4
+
+Masoretic text from Sefaria, with vowels and without cantillation marks; matches Lucy's sheet (Sidur/IMG_0509). English is a plain rendering written for this sidur.
+
+א וַיֹּאמֶר שְׁמוּאֵל אֶל־שָׁאוּל אֹתִי שָׁלַח יְהוָה לִמְשָׁחֳךָ לְמֶלֶךְ עַל־עַמּוֹ עַל־יִשְׂרָאֵל וְעַתָּה שְׁמַע לְקוֹל דִּבְרֵי יְהוָה׃
+
+ב כֹּה אָמַר יְהוָה צְבָאוֹת פָּקַדְתִּי אֵת אֲשֶׁר־עָשָׂה עֲמָלֵק לְיִשְׂרָאֵל אֲשֶׁר־שָׂם לוֹ בַּדֶּרֶךְ בַּעֲלֹתוֹ מִמִּצְרָיִם׃
+
+ג עַתָּה לֵךְ וְהִכִּיתָה אֶת־עֲמָלֵק וְהַחֲרַמְתֶּם אֶת־כָּל־אֲשֶׁר־לוֹ וְלֹא תַחְמֹל עָלָיו וְהֵמַתָּה מֵאִישׁ עַד־אִשָּׁה מֵעֹלֵל וְעַד־יוֹנֵק מִשּׁוֹר וְעַד־שֶׂה מִגָּמָל וְעַד־חֲמוֹר׃
+
+ד וַיְשַׁמַּע שָׁאוּל אֶת־הָעָם וַיִּפְקְדֵם בַּטְּלָאִים מָאתַיִם אֶלֶף רַגְלִי וַעֲשֶׂרֶת אֲלָפִים אֶת־אִישׁ יְהוּדָה׃
+
+1 Samuel said to Saul: "Adonai sent me to anoint you king over God's people Israel. Now listen to the words of Adonai.
+
+2 This is what Adonai of hosts says: I remember what Amalek did to Israel, how it attacked them on the way as they came up out of Egypt.
+
+3 Now go and strike Amalek, and destroy everything that belongs to it. Do not spare them: put to death man and woman, child and infant, ox and sheep, camel and donkey."
+
+4 Saul called the people together and counted them at Telaim: two hundred thousand foot soldiers, and ten thousand men of Judah.
+
+## Blessings After the Haftarah
+
+From Lucy's sheet (Sidur/IMG_0510), paragraphs 1 to 3.
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, צוּר כָּל הָעוֹלָמִים, צַדִּיק בְּכָל הַדּוֹרוֹת, הָאֵל הַנֶּאֱמָן הָאוֹמֵר וְעֹשֶׂה, הַמְדַבֵּר וּמְקַיֵּם, שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶדֶק.
+
+נֶאֱמָן אַתָּה הוּא יְיָ אֱלֹהֵינוּ, וְנֶאֱמָנִים דְּבָרֶיךָ, וְדָבָר אֶחָד מִדְּבָרֶיךָ אָחוֹר לֹא יָשׁוּב רֵיקָם, כִּי אֵל מֶלֶךְ נֶאֱמָן וְרַחֲמָן אָתָּה. בָּרוּךְ אַתָּה יְיָ, הָאֵל הַנֶּאֱמָן בְּכָל דְּבָרָיו.
+
+רַחֵם עַל צִיּוֹן כִּי הִיא בֵּית חַיֵּינוּ, וְלַעֲלוּבַת נֶפֶשׁ תּוֹשִׁיעַ בִּמְהֵרָה בְיָמֵינוּ. בָּרוּךְ אַתָּה יְיָ, מְשַׂמֵּחַ צִיּוֹן בְּבָנֶיהָ.
+
+Baruch atah Adonai, Eloheinu melech ha'olam, tzur kol ha'olamim, tzadik b'chol hadorot, ha'El hane'eman ha'omeir v'oseh, ham'dabeir um'kayeim, shekol d'varav emet vatzedek.
+
+Ne'eman atah hu Adonai Eloheinu, v'ne'emanim d'varecha, v'davar echad mid'varecha achor lo yashuv reikam, ki El melech ne'eman v'rachaman atah. Baruch atah Adonai, ha'El hane'eman b'chol d'varav.
+
+Racheim al Tziyon ki hi beit chayeinu, v'la'aluvat nefesh toshia bimheirah v'yameinu. Baruch atah Adonai, m'sameiach Tziyon b'vaneha.
+
+Blessed are You, Adonai our God, Ruler of the universe, Rock of all worlds, righteous in every generation, the faithful God who says and does, who speaks and fulfills, for all Your words are true and just.
+
+You are faithful, Adonai our God, and Your words are faithful; not one of Your words comes back unfulfilled, for You are a faithful and compassionate God and Sovereign. Blessed are You, Adonai, the God who is faithful in all Your words.
+
+Have compassion on Zion, for it is the home of our life, and soon, in our days, bring help to those who are sad in spirit. Blessed are You, Adonai, who makes Zion happy with her children.

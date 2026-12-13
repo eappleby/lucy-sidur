@@ -5,11 +5,12 @@ Project: a sidur (prayer book) for Lucy's bat mitzvah, March 20, 2027 at 390 Soc
 ## Key files
 
 - `sidur-draft.md` is the working outline of the book. Lucy's pages hold first person bullets of her key points, in her own words, until the family dictates final text.
-- The shareable "Lucy's Sidur" Google Doc (https://docs.google.com/document/d/12L6MUXqn5XktArxDdQy0sIg6nbrPo-NRxE2cUihWfLw/edit) is where the book is now edited. It mirrors `sidur-draft.md` with About, Hebrew, transliteration, and English added, one prayer per page (page break before each section heading). Keep both in sync when either changes. The earlier Claude Doc version is no longer updated.
+- The shareable "Lucy's Sidur" Google Doc (https://docs.google.com/document/d/12L6MUXqn5XktArxDdQy0sIg6nbrPo-NRxE2cUihWfLw/edit) is where the book is now edited. It mirrors `sidur-draft.md` with About, Hebrew, transliteration, and English added, one prayer per page (page break before each section heading). Type: English in Lora (body 13 pt, headings 22/18/16 pt, bold labels), Hebrew in Frank Ruhl Libre 18 pt, right to left. Setting a font through the Docs API with weight 400 clears bold, so bold text needs weight 700. Keep both in sync when either changes. The earlier Claude Doc version is no longer updated.
 - `liturgy.md` holds the Hebrew, transliteration, and English set in the Google Doc, with the source and wording choices behind them.
 - `archive/` holds superseded drafts; do not edit.
 - `notes.md` is the canonical record. Each section lists what Natalie's sidur had and what Lucy dictated.
-- `Sidur/*.heic` are photos of Natalie's sidur (reference only; do not edit).
+- `Sidur/*.heic` are photos of Natalie's sidur and of Lucy's Torah and Haftarah sheets (IMG_0507 to IMG_0510); reference only, do not edit.
+- Stage directions in the doc (who leads or sings a prayer) go in an italic line under the heading, such as "Sung by Miranda".
 - `sources/` holds Lucy's own writing. It is in her voice, so it can be quoted and used to calibrate tone.
 
 ## Rules

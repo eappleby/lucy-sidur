@@ -27,9 +27,9 @@ Studying for my bat mitzvah has taught me that it isn't about how easy something
 
 ## The Tallit
 
-[Draft text, revised with Lucy 2026-12-13:]
+[Draft text, revised with Lucy 2026-12-13. "My tallit is my dad's" added from Dad's note on 2026-12-13; confirm with Lucy.]
 
-My tallit came from my Safta, who brought it from LA the last time she visited, so I could practice with it. When we got home, she told me to try it on, and it was really itchy and scratchy. The fringes mostly remind me of knots that are annoying to get out. Safta also gave me one piece of advice: "Don't let it touch the floor." I didn't really understand why at first, but at Fig Tree I found out it's because the tallit is holy, so you treat it with respect.
+My tallit is my dad's. My Safta brought it from LA the last time she visited, so I could practice with it. When we got home, she told me to try it on, and it was really itchy and scratchy. The fringes mostly remind me of knots that are annoying to get out. Safta also gave me one piece of advice: "Don't let it touch the floor." I didn't really understand why at first, but at Fig Tree I found out it's because the tallit is holy, so you treat it with respect.
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
@@ -133,15 +133,14 @@ There are also a lot of homeless people in New York City. It's hard for me, beca
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-### Sim Shalom and Oseh Shalom
+### Oseh Shalom
 
-[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
+[Sim Shalom cut by Dad, 2026-12-13. Hebrew, transliteration, and translation in liturgy.md]
 
 [Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 Peace for the whole world is hard, because at some point everyone's going to have an argument. But I think peace can start small, with the people around you. One time Hazel wouldn't let me borrow a sweater, even though I've given her so many of mine to borrow and sometimes even keep. I was really upset, and we went to our rooms. Then she came back, and we made up.
 
-[Sim Shalom and Oseh Shalom translations in liturgy.md]
 
 ---
 
@@ -170,7 +169,7 @@ When the Torah is passed to me, I'll think about what got passed down to get her
 
 [Miranda's reading, if any]
 
-### Shema, Echad, Gadlu
+### Shema and Echad
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
@@ -192,44 +191,42 @@ To me, the best offering isn't the most perfect thing. It's something I really l
 
 ### Aliyot
 
-[Three aliyot (Dad, 2026-12-13), matching the three parts of Lucy's sheet. Confirm order with Miranda. Hebrew of Leviticus 1:1 to 6 set in the Google Doc; text in liturgy.md]
+[Order changed by Dad 2026-12-13: parents first, then the Shooks, then Safta and Saba; Annette and Michael Weinberg removed. Each aliyah sits on its own page in the doc with its verses, in the order of the service. Confirm with Miranda.]
 
-**First Aliyah (verses 1 to 2):** Dina and Jerry Appleby (Safta and Saba), Lucy's grandparents; Shiri and Jon Shook, Lucy's aunt and uncle; Natalie Shook, Lucy's cousin
-
-**Second Aliyah (verses 3 to 4):** Rachel and Evan Appleby, Lucy's parents
-
-**Third Aliyah (verses 5 to 6):** Annette Weinberg, Lucy's great-aunt (Saba's sister); Michael Weinberg, Lucy's cousin (Annette's son)
-
-**Maftir:** Lucy
-
-**Leviticus 1:1 to 6**
-
+**First Aliyah, verses 1 and 2:** Rachel and Evan Appleby, Lucy's parents
+About these verses: God calls to Moses from the Tent of Meeting and tells him to teach the Israelites how to bring an offering from their herds and flocks.
 1 The Eternal called to Moses and spoke to him from the Tent of Meeting, saying:
 2 Speak to the Israelite people and say to them: When any of you brings an offering to the Eternal, bring it from the cattle, from the herd or from the flock.
+
+**Second Aliyah, verses 3 and 4:** Shiri and Jon Shook, Lucy's aunt and uncle, and Natalie Shook, Lucy's cousin
+About these verses: A burnt offering from the herd must be a male without blemish. The person brings it to the entrance of the Tent of Meeting and lays a hand on its head.
 3 If the offering is a burnt offering from the herd, bring a male without blemish. Bring it to the entrance of the Tent of Meeting, so that it is accepted on your behalf before the Eternal.
 4 Lay a hand on the head of the burnt offering, so that it is accepted on your behalf, to make atonement for you.
+
+**Third Aliyah, verses 5 and 6:** Dina and Jerry Appleby (Safta and Saba), Lucy's grandparents
+About these verses: The bull is slaughtered, Aaron's sons the priests dash its blood against the altar, and the offering is skinned and cut into pieces.
 5 The bull is slaughtered before the Eternal, and Aaron's sons, the priests, offer the blood, dashing it against all sides of the altar at the entrance of the Tent of Meeting.
 6 The burnt offering is skinned and cut into pieces.
 
-[Translation is a plain rendering for review; replace with Miranda's preferred translation if she has one.]
+**Maftir:** Lucy
 
-### Haftarah
+[Hebrew of each pair of verses is in the doc and liturgy.md. Translation is a plain rendering for review; replace with Miranda's preferred translation if she has one.]
 
-[Lucy chants the Haftarah blessings and the Haftarah. Confirm which Haftarah (Shabbat Zachor's is 1 Samuel 15), then a short interview once Lucy knows the story.]
+### Blessing Before the Haftarah
 
-### Mi Shebeirach for Healing
+[From Lucy's sheet (Sidur/IMG_0508), set in seven lines as on the sheet. Hebrew, transliteration, and translation in liturgy.md]
 
-[Same as Natalie's p. 26 (Debbie Friedman's song). Not typed into the doc; copy from Natalie's sidur if wanted.]
+### Haftarah: 1 Samuel 15:1 to 4
 
-### Mi Shebeirach for the Parents
+[Shabbat Zachor. Lucy chants verses 1 to 4 (Sidur/IMG_0509). Explanation, Hebrew, and translation in the doc and liturgy.md. A short interview with Lucy about the story is still to come.]
 
-May God who blessed our ancestors, Abraham, Isaac, and Jacob, Sarah, Rebecca, Rachel, and Leah, bless Rachel and Evan, parents of
+### Blessings After the Haftarah
 
-Lucy Gwen Appleby · Leor bat Evan v'Rachel [Hebrew spelling: Safta to confirm]
-
-who becomes a bat mitzvah today. They give thanks for the strength to raise their daughter to reach this day. Guide them to recognize her new responsibilities among the Jewish people. Bless them with joy and fulfillment on this and every day. May they see her life filled with mitzvot, and stand with her through all the moments still to come. And let us say together as we support them at this awesome moment: Amen.
+[From Lucy's sheet (Sidur/IMG_0510), which shows paragraphs 1 to 3. Check whether her sheet continues with more paragraphs.]
 
 ### Returning the Torah
+
+*Sung by Miranda*
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
@@ -243,6 +240,8 @@ who becomes a bat mitzvah today. They give thanks for the strength to raise thei
 
 ## Aleinu
 
+*Sung by Miranda, with everyone joining in*
+
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 [Draft text dictated with Dad, 2026-12-13, for Lucy to review. Robin, Finn, Toby, and Mila added by Dad.]
@@ -253,11 +252,13 @@ I babysit Robin and Finn, and when I'm around little kids, like Toby and Mila, I
 
 ## We Remember
 
+*Read by Miranda*
+
 *Today we wish all of Lucy's family could have shared in the joy. We remember with love those who are no longer with us.*
 
 Sharon Rogers (Nana) and William David Rogers (Pop Pop), Lucy's grandparents, Rachel's parents
 Kerman Ladner, Lucy's great-grandfather, Nana's father
-Carol Mulkey, Lucy's great-grandmother, Pop Pop's mother
+Carol Rogers, Lucy's great-grandmother, Pop Pop's mother
 Gabi Malkin, Lucy's great-uncle, husband of Safta's sister Perchiya
 
 May their memories always be a blessing.
@@ -265,6 +266,8 @@ May their memories always be a blessing.
 *Please rise to honor their memory as together we recite the Kaddish.*
 
 ## Mourner's Kaddish
+
+*Led by Miranda, with Lucy and everyone joining in*
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
