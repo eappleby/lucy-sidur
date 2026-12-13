@@ -12,6 +12,10 @@ Prayer book for Lucy's bat mitzvah (March 20, 2027). It follows the prayers in N
 - `Claude outputs/`: copies of files sent in chat; ignored by git.
 - `archive/`: superseded drafts (`sidur-draft-v1-prose.md`, the prose draft that read as too polished).
 
+## Design notes
+
+- Handwritten margin notes from Lucy to guests (see "Design ideas" in `notes.md`).
+
 ## Process
 
 1. Interview Lucy for each section and record her answers in `notes.md`.

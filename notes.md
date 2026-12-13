@@ -6,6 +6,11 @@ Source: photos of Natalie's sidur in `Sidur/` (IMG_0352 to IMG_0383, plus IMG_05
 
 How to use this file: Hebrew and transliteration carry over unchanged unless noted. For each section, "Natalie's version" is a short reference to what was there, and "Lucy's version" holds what Lucy dictates, in her own words. Status is one of: todo, in progress, drafted, final.
 
+## Design ideas
+
+- Margin notes from Lucy (Dad, 2026-12-13): small handwritten notes with arrows in the margins, from Lucy to the guests, in addition to the main text. First one: next to the last section of her Torah portion (verses 5 to 6), "This is the hard part. Pray for me." Ideally Lucy writes them by hand and they are scanned.
+  - Notes should add something new, not repeat the main text: stage directions and asides ("You can sit down now," "Almost halfway!" "Sing along"). Best source: give Lucy a printed draft and a pen and let her scribble.
+
 ---
 
 ## Front matter
@@ -57,6 +62,8 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
   - Why a Jewish camp: "Because I want to be with kids that did the same sort of stuff that I did, and I could talk about that sort of stuff with them. But I also thought it would just be a fun experience." Has it been: "Yes." Especially fun because they're Jewish: "It's not exactly especially fun, but it definitely adds something more."
   - What she likes most about being Jewish: "The community. Like camp and Fig Tree and all that sort of stuff."
   - Something she'd want to do when she's older: "Maybe be kosher, or do more Shabbat every week, that we never do."
+- Answered with Lucy (2026-12-13): before camp, she liked celebrating the holidays at home ("Hanukkah and Shabbat"); Dad added Passover, the sukkah in the backyard, and pandemic Shabbat FaceTimes with Saba and Safta, which she agreed with. "My friends had gone to Jewish camps as well. So I was like, that's cool." She wanted a Jewish camp "for the experience of everyone else around me that are like the same as me and celebrate the same sort of traditions." Dad and Rachel: Camp Pembroke is where Judaism became a bigger part of her life; she came home saying she'd keep kosher.
+- Open question (2026-12-13): the Israel and cousins Layla and Rafael line was Dad's addition; Rachel and Evan agree it wasn't her reason (that trip was beach time, not religious). Lucy asked to go to a Jewish camp before Camp Pembroke, so something earlier mattered. Candidates: Shabbat FaceTimes with Safta and Saba during the pandemic, celebrating every holiday at home (Rachel especially: Purim, Passover), Safta emphasizing Jewish identity. Not Juniper and Ruby (close Jewish friends came in fifth or sixth grade, after camp started). Ask Lucy: earliest Jewish memory; what made her want a Jewish camp; holidays at home or Shabbat calls with Safta?
 - Status: drafted
 
 ### 5. The Tallit and blessing (pp. 4 to 5)
@@ -290,7 +297,7 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 
 ### 23. Aliyot (pp. 21 to 23)
 - Natalie's version: three aliyot for family groups, each with Hebrew verses and translation.
-- Lucy's aliyot (decided 2026-12-12, voice): four groups, in this order: 1) Saba and Safta (Dina and Jerry Appleby); 2) Aunt Shiri, Uncle Jon, and cousin Natalie Shook; 3) Evan and Rachel; 4) Annette Weinberg (Saba's sister, Lucy's great-aunt) and Michael Weinberg (Annette's son). Only people who have had a b'nai mitzvah or are eligible; Owen not included. Her verses are split in three on her sheet, so confirm the four way split with Miranda and Safta.
+- Lucy's aliyot (updated 2026-12-13): three groups to match the three parts of her sheet: 1) Saba and Safta with Aunt Shiri, Uncle Jon, and cousin Natalie (verses 1 to 2); 2) Evan and Rachel (verses 3 to 4); 3) Annette Weinberg (Saba's sister) and Michael Weinberg (her son) (verses 5 to 6); then Lucy's maftir. Confirm order with Miranda.
 - Status: todo
 
 ### 24. Maftir (p. 24)
@@ -337,7 +344,7 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 
 ### 31. Remembrance list (p. 30)
 - Natalie's version: names of family who have died. The Appleby side (Bouader and Appleby great grandparents, Yosef Bouader, Simi Adari, J'amila Malka) is shared with Lucy.
-- Lucy's version (Dad, 2026-12-13): list only people Lucy knew: Sharon Rogers (Nana) and William David Rogers (Pop Pop); Kerman Ladner, Rachel's grandfather (Nana's father); Pop Pop's mother (name to confirm); Gabi Malkin, husband of Safta's sister Perchiya. Natalie's other names are dropped because Lucy never knew them. Lucy's one memory is Pop Pop being at a Thanksgiving (see section 14).
+- Lucy's version (Dad, 2026-12-13): list only people Lucy knew: Sharon Rogers (Nana) and William David Rogers (Pop Pop); Kerman Ladner, Rachel's grandfather (Nana's father); Pop Pop's mother, Grandma Carol Mulkey ( likely met Lucy once, at Nana's funeral); Gabi Malkin, husband of Safta's sister Perchiya. Natalie's other names are dropped because Lucy never knew them. Lucy's one memory is Pop Pop being at a Thanksgiving (see section 14).
 - Status: todo
 
 ### 32. Mourner's Kaddish (pp. 31 to 32)
@@ -357,7 +364,7 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 
 ### 34. Tikkun olam, mitzvah project (p. 34)
 - Natalie's version: baby photo, description of her mitzvah project, donation QR code.
-- Lucy's project: leaning strongly toward dogs (2026-12-11). Details still to decide.
+- Lucy's project (2026-12-13): raising money for no-kill animal shelters. Specific shelters and activities still to decide.
 - Lucy's version (dictated 2026-12-11, her words, lightly cleaned):
   - Best afternoon with a dog: "Either with Kiki or with Essex, but I'll just pick Kiki for this one because I've already talked a lot about Essex and I don't pick favorites." "I was just walking and it was really fun, and I enjoyed it a lot because it was really calming and it was nice." "She did wag her tail."
   - What she'd do with money raised: "I would give it to animal shelters, to help them keep their dogs, because if they don't get rid of the dogs in a month or even longer, they would put the dog down, which basically means they'd kill the dog. And I just think that's not fair for some dogs."
