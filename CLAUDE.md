@@ -4,7 +4,8 @@ Project: a sidur (prayer book) for Lucy's bat mitzvah, March 20, 2027 at 390 Soc
 
 ## Key files
 
-- `sidur-draft.md` is the working outline of the book. Lucy's pages hold bullets of her key points until the family dictates final text.
+- `sidur-draft.md` is the working outline of the book. Lucy's pages hold first person bullets of her key points, in her own words, until the family dictates final text.
+- The shareable "Lucy's Sidur" doc (https://claude.ai/artifact/GE76KtTHqY7rubnRahc7TJ) mirrors `sidur-draft.md` with About and prayer text added. Keep both in sync when either changes.
 - `archive/` holds superseded drafts; do not edit.
 - `notes.md` is the canonical record. Each section lists what Natalie's sidur had and what Lucy dictated.
 - `Sidur/*.heic` are photos of Natalie's sidur (reference only; do not edit).

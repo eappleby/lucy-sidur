@@ -6,7 +6,8 @@ Prayer book for Lucy's bat mitzvah (March 20, 2027). It follows the prayers in N
 
 - `Sidur/`: photos of Natalie's sidur, used as the reference for structure and Hebrew text (IMG_0505 and IMG_0506 are pages 17 and 18), plus Lucy's Torah portion sheet (IMG_0507).
 - `notes.md`: section by section record of Lucy's interview answers and decisions.
-- `sidur-draft.md`: the working outline of the book in service order. Lucy's pages list her key points as bullets; final text replaces them as the family dictates it.
+- `sidur-draft.md`: the working outline of the book in service order. Lucy's pages list her key points as first person bullets in her voice; final text replaces them as the family dictates it.
+- Shareable version: the "Lucy's Sidur" doc (https://claude.ai/artifact/GE76KtTHqY7rubnRahc7TJ), with an explanation and the prayer text above Lucy's first person notes for each section.
 - `sources/`: Lucy's own writing used as source material (for example `family-history-report.txt`, used for the Ancestors section).
 - `Claude outputs/`: copies of files sent in chat; ignored by git.
 - `archive/`: superseded drafts (`sidur-draft-v1-prose.md`, the prose draft that read as too polished).
