@@ -1,6 +1,6 @@
 # Lucy's Sidur: Working Outline
 
-Outline of 2026-12-12. Each of Lucy's pages lists her key points as first person bullets in her voice, for the family to write from. When the family dictates final text for a page, it replaces the bullets word for word. Items in [brackets] are placeholders or instructions. Hebrew and transliteration come from Natalie's sidur unless noted. The earlier prose draft is in `archive/sidur-draft-v1-prose.md`.
+Outline of 2026-12-12, updated 2026-12-13. Each of Lucy's pages lists her key points as first person bullets in her voice, for the family to write from. When the family dictates final text for a page, it replaces the bullets word for word. Items in [brackets] are placeholders or instructions. Hebrew and transliteration come from Natalie's sidur unless noted. The earlier prose draft is in `archive/sidur-draft-v1-prose.md`.
 
 ---
 
@@ -31,13 +31,13 @@ Studying for my bat mitzvah has taught me that it isn't about how easy something
 
 My tallit came from my Safta, who brought it from LA the last time she visited, so I could practice with it. When we got home, she told me to try it on, and it was really itchy and scratchy. The fringes mostly remind me of knots that are annoying to get out. Safta also gave me one piece of advice: "Don't let it touch the floor." I didn't really understand why at first, but at Fig Tree I found out it's because the tallit is holy, so you treat it with respect.
 
-[Blessing: Hebrew and transliteration from Natalie's p. 5, with translation]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ## Shehechiyanu
 
-[Hebrew and transliteration from Natalie's p. 5]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 There are a lot of people I want to thank for helping me become a bat mitzvah. My Safta helped me learn all of my stuff. My mom and dad helped organize everything for today and got the place ready. Rabbi Ami at Fig Tree helped me learn about the Torah, and my teachers over the years helped teach me Hebrew. Hazel didn't really help me at all.
 
@@ -45,9 +45,9 @@ She played her audiobooks really loud while I was studying, and when I told her 
 
 ## La'asok B'divrei Torah
 
-[Hebrew and transliteration from Natalie's p. 6]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 The hardest part of studying for the Torah is the words. In the beginning, when I didn't know any of the words, they were hard to pronounce. My favorite part is when it's done. I can then go over it, even though I know it, just to perfect it.
 
@@ -67,9 +67,9 @@ On the day of my bat mitzvah, I pray that I keep learning to take responsibility
 
 ## Barchu
 
-[Hebrew and transliteration from Natalie's p. 7]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review. Check with Lucy: "I love the Barchu" was Dad's impression, not her words.]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13. Check with Lucy: "I love the Barchu" was Dad's impression, not her words.]
 
 I love the Barchu because everyone sings together, and it feels a little less nervous and a little more special. At camp, when we sing together, it makes me feel more connected to the kids around me and the community.
 
@@ -77,9 +77,9 @@ My favorite prayer to sing is the blessing right before the Haftarah. It's the f
 
 ## Shema and Baruch Shem
 
-[Hebrew and transliteration from Natalie's pp. 7 to 8]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 I like to think that I listen to my friends and they listen to me. Usually we're talking about what happened over the weekend. But one time I told a friend that something she kept saying didn't make me feel good. I don't think she meant anything by it, but she said, "Okay, I'll stop doing that." And she never did it again.
 
@@ -87,9 +87,9 @@ Some people pray to God for things to get better. I don't really believe in God.
 
 ## V'ahavta
 
-[Hebrew and transliteration from Natalie's pp. 8 to 9]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 I think going to Hebrew school and learning Hebrew is important, so you can have a bat or bar mitzvah and stay connected. If I have kids, I want them to do that too, and do Shabbat, so they can follow their Jewish roots and stuff. It's like a family legacy. And I'll teach them to spin a dreidel upside down, like my dad taught me. It's kind of hard to do.
 
@@ -99,19 +99,19 @@ If I could put words on our front door, they'd say: "Hi! Welcome in! Good to see
 
 ## Amidah
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 When I have quiet time, I space out and think about what I'm going to wear tomorrow or what I'm going to eat for lunch. Once I sat for a full hour just saying potato.
 
 ### Adonai S'fatai
 
-[Hebrew, transliteration, and translation from Natalie's p. 10]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### Avot v'Imahot: Our Ancestors
 
-[Hebrew and transliteration from Natalie's p. 11]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 I'm from New York City. My parents met here after my dad moved from California for work and my mom came from Mississippi to go to NYU.
 
@@ -121,9 +121,9 @@ My mom grew up in Gulfport, Mississippi. Her family came from England, Germany, 
 
 ### Gevurot: God's Might
 
-[Hebrew and transliteration from Natalie's p. 12]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 When I see shelter dogs that don't get a home, I feel upset. Dogs with three legs, two legs, one leg always get passed up. All dogs deserve a home.
 
@@ -131,17 +131,17 @@ There are also a lot of homeless people in New York City. It's hard for me, beca
 
 ### Kedushah
 
-[Hebrew, transliteration, and translation from Natalie's pp. 12 to 14]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### Sim Shalom and Oseh Shalom
 
-[Hebrew and transliteration from Natalie's p. 14]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-[Draft text dictated by Dad, 2026-12-13, for Lucy to review:]
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
 
 Peace for the whole world is hard, because at some point everyone's going to have an argument. But I think peace can start small, with the people around you. One time Hazel wouldn't let me borrow a sweater, even though I've given her so many of mine to borrow and sometimes even keep. I was really upset, and we went to our rooms. Then she came back, and we made up.
 
-[Oseh Shalom translation from Natalie's p. 14]
+[Sim Shalom and Oseh Shalom translations in liturgy.md]
 
 ---
 
@@ -155,7 +155,7 @@ Peace for the whole world is hard, because at some point everyone's going to hav
 
 ### Opening the Ark
 
-[Hebrew and transliteration from Natalie's p. 16]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### L'dor Vador: From Generation to Generation
 
@@ -172,11 +172,11 @@ When the Torah is passed to me, I'll think about what got passed down to get her
 
 ### Shema, Echad, Gadlu
 
-[Hebrew, transliteration, and translation from Natalie's p. 18]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### Blessings Before and After the Torah
 
-[Hebrew, transliteration, and translation from Natalie's pp. 18 to 19]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### My Torah Portion: Vayikra, Leviticus 1:1 to 6
 
@@ -192,7 +192,7 @@ To me, the best offering isn't the most perfect thing. It's something I really l
 
 ### Aliyot
 
-[Three aliyot (Dad, 2026-12-13), matching the three parts of Lucy's sheet. Confirm order with Miranda. Hebrew from Lucy's sheet.]
+[Three aliyot (Dad, 2026-12-13), matching the three parts of Lucy's sheet. Confirm order with Miranda. Hebrew of Leviticus 1:1 to 6 set in the Google Doc; text in liturgy.md]
 
 **First Aliyah (verses 1 to 2):** Dina and Jerry Appleby (Safta and Saba), Lucy's grandparents; Shiri and Jon Shook, Lucy's aunt and uncle; Natalie Shook, Lucy's cousin
 
@@ -219,7 +219,7 @@ To me, the best offering isn't the most perfect thing. It's something I really l
 
 ### Mi Shebeirach for Healing
 
-[Same as Natalie's p. 26]
+[Same as Natalie's p. 26 (Debbie Friedman's song). Not typed into the doc; copy from Natalie's sidur if wanted.]
 
 ### Mi Shebeirach for the Parents
 
@@ -231,7 +231,7 @@ who becomes a bat mitzvah today. They give thanks for the strength to raise thei
 
 ### Returning the Torah
 
-[Hebrew, transliteration, and translation from Natalie's pp. 27 to 28]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### D'var Torah, Parents' Remarks, Birkat Kohanim
 
@@ -243,13 +243,13 @@ who becomes a bat mitzvah today. They give thanks for the strength to raise thei
 
 ## Aleinu
 
-[Hebrew and transliteration from Natalie's p. 29]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 [Draft text dictated with Dad, 2026-12-13, for Lucy to review. Robin, Finn, Toby, and Mila added by Dad.]
 
 I babysit Robin and Finn, and when I'm around little kids, like Toby and Mila, I kind of just make sure they're having fun and they're okay. And I take care of my sister, even when she's being annoying. I just ignore it. Climate change is a really big thing. One time at camp I picked up a piece of trash on a Monday, even though we only had to do it on Fridays. It's small, but inch by inch it makes a difference. If I could fix climate change a little bit, that'd be enough.
 
-[Aleinu translation from Natalie's p. 29]
+[Aleinu translation in liturgy.md]
 
 ## We Remember
 
@@ -266,7 +266,7 @@ May their memories always be a blessing.
 
 ## Mourner's Kaddish
 
-[Hebrew, transliteration, and translation from Natalie's pp. 31 to 32]
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ---
 

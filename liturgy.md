@@ -1,0 +1,254 @@
+# Liturgy
+
+Hebrew, transliteration, and English set in the Google Doc on 2026-12-13. Where a section lists only Hebrew, the transliteration and English are the ones already in `sidur-draft.md` and the doc.
+
+Sources and choices:
+
+- Hebrew prayer text checked word by word against the Metsudah siddur and Siddur Ashkenaz on Sefaria, adjusted to the Reform wording Natalie's sidur uses (Avot v'Imahot with the matriarchs, Gevurot with m'chayeih hakol). God's name is printed as יְיָ, as in Natalie's sidur.
+- Gevurot includes mashiv haruach umorid hagashem, the winter line, since March 20 is before Passover. Natalie's (May) had morid hatal.
+- Peace: the doc heading names Sim Shalom, so Sim Shalom is set here. Natalie's sidur used Shalom Rav instead; confirm with Miranda.
+- Leviticus 1:1 to 6: Masoretic text from Sefaria (Miqra according to the Masorah), with vowels and without cantillation marks.
+- English translations are plain renderings written for this sidur.
+- Mi Shebeirach for Healing is not set: Natalie's sidur uses Debbie Friedman's song, whose words are under copyright. Copy it from Natalie's p. 26 if the family wants it.
+
+## Tallit
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהִתְעַטֵּף בַּצִּיצִית.
+
+## Shehechiyanu
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, שֶׁהֶחֱיָנוּ וְקִיְּמָנוּ וְהִגִּיעָנוּ לַזְּמַן הַזֶּה.
+
+## La'asok B'divrei Torah
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לַעֲסֹק בְּדִבְרֵי תוֹרָה.
+
+## Barchu
+
+בָּרְכוּ אֶת יְיָ הַמְבֹרָךְ.
+
+בָּרוּךְ יְיָ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
+
+## Shema and Baruch Shem
+
+שְׁמַע יִשְׂרָאֵל, יְיָ אֱלֹהֵינוּ, יְיָ אֶחָד.
+
+בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
+
+## V'ahavta
+
+וְאָהַבְתָּ אֵת יְיָ אֱלֹהֶיךָ בְּכָל לְבָבְךָ וּבְכָל נַפְשְׁךָ וּבְכָל מְאֹדֶךָ. וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם עַל לְבָבֶךָ. וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ. וּקְשַׁרְתָּם לְאוֹת עַל יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ. וּכְתַבְתָּם עַל מְזֻזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ.
+
+לְמַעַן תִּזְכְּרוּ וַעֲשִׂיתֶם אֶת כָּל מִצְוֹתָי, וִהְיִיתֶם קְדֹשִׁים לֵאלֹהֵיכֶם. אֲנִי יְיָ אֱלֹהֵיכֶם אֲשֶׁר הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיוֹת לָכֶם לֵאלֹהִים, אֲנִי יְיָ אֱלֹהֵיכֶם.
+
+V'ahavta et Adonai Elohecha b'chol l'vav'cha uv'chol nafsh'cha uv'chol m'odecha. V'hayu had'varim ha'eileh asher anochi m'tzav'cha hayom al l'vavecha. V'shinantam l'vanecha v'dibarta bam, b'shivt'cha b'veitecha uv'lecht'cha vaderech, uv'shochb'cha uv'kumecha. Uk'shartam l'ot al yadecha, v'hayu l'totafot bein einecha. Uch'tavtam al m'zuzot beitecha uvisharecha.
+
+L'ma'an tizk'ru va'asitem et kol mitzvotai, vih'yitem k'doshim leiloheichem. Ani Adonai Eloheichem, asher hotzeiti et'chem mei'eretz Mitzrayim lih'yot lachem leilohim. Ani Adonai Eloheichem.
+
+You shall love Adonai your God with all your heart, with all your soul, and with all your might. Take to heart these words that I command you today. Teach them to your children, and speak of them when you sit in your home and when you walk on your way, when you lie down and when you rise up. Bind them as a sign on your hand, and let them be a symbol between your eyes. Write them on the doorposts of your house and on your gates.
+
+So that you remember and do all My mitzvot, and be holy to your God. I am Adonai your God, who brought you out of the land of Egypt to be your God. I am Adonai your God.
+
+## Adonai S'fatai
+
+אֲדֹנָי שְׂפָתַי תִּפְתָּח, וּפִי יַגִּיד תְּהִלָּתֶךָ.
+
+## Avot v'Imahot
+
+בָּרוּךְ אַתָּה יְיָ, אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ וְאִמּוֹתֵינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵאלֹהֵי יַעֲקֹב, אֱלֹהֵי שָׂרָה, אֱלֹהֵי רִבְקָה, אֱלֹהֵי רָחֵל, וֵאלֹהֵי לֵאָה. הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, וְקוֹנֵה הַכֹּל, וְזוֹכֵר חַסְדֵי אָבוֹת וְאִמָּהוֹת, וּמֵבִיא גְּאֻלָּה לִבְנֵי בְנֵיהֶם, לְמַעַן שְׁמוֹ בְּאַהֲבָה. מֶלֶךְ עוֹזֵר וּמוֹשִׁיעַ וּמָגֵן. בָּרוּךְ אַתָּה יְיָ, מָגֵן אַבְרָהָם וְעֶזְרַת שָׂרָה.
+
+Baruch atah Adonai, Eloheinu v'Elohei avoteinu v'imoteinu, Elohei Avraham, Elohei Yitzchak, v'Elohei Yaakov, Elohei Sarah, Elohei Rivkah, Elohei Rachel, v'Elohei Leah. Ha'El hagadol hagibor v'hanora, El elyon, gomeil chasadim tovim, v'koneih hakol, v'zocheir chasdei avot v'imahot, umeivi g'ulah livnei v'neihem, l'ma'an sh'mo b'ahavah. Melech ozeir umoshia umagein. Baruch atah Adonai, magein Avraham v'ezrat Sarah.
+
+Blessed are You, Adonai our God and God of our fathers and mothers: God of Abraham, God of Isaac, and God of Jacob, God of Sarah, God of Rebecca, God of Rachel, and God of Leah. Great, mighty, and awesome God, God on high, who acts with lovingkindness and creates all things, who remembers the kindness of our fathers and mothers, and who lovingly brings redemption to their children's children for the sake of God's name. Sovereign who helps, saves, and shields. Blessed are You, Adonai, Shield of Abraham and Help of Sarah.
+
+## Gevurot
+
+אַתָּה גִּבּוֹר לְעוֹלָם אֲדֹנָי, מְחַיֵּה הַכֹּל אַתָּה, רַב לְהוֹשִׁיעַ. מַשִּׁיב הָרוּחַ וּמוֹרִיד הַגֶּשֶׁם. מְכַלְכֵּל חַיִּים בְּחֶסֶד, מְחַיֵּה הַכֹּל בְּרַחֲמִים רַבִּים, סוֹמֵךְ נוֹפְלִים, וְרוֹפֵא חוֹלִים, וּמַתִּיר אֲסוּרִים, וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר. מִי כָמוֹךָ בַּעַל גְּבוּרוֹת וּמִי דּוֹמֶה לָּךְ, מֶלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִיחַ יְשׁוּעָה. וְנֶאֱמָן אַתָּה לְהַחֲיוֹת הַכֹּל. בָּרוּךְ אַתָּה יְיָ, מְחַיֵּה הַכֹּל.
+
+Atah gibor l'olam Adonai, m'chayeih hakol atah, rav l'hoshia. Mashiv haruach umorid hagashem. M'chalkeil chayim b'chesed, m'chayeih hakol b'rachamim rabim, someich noflim, v'rofei cholim, umatir asurim, um'kayeim emunato lisheinei afar. Mi chamocha ba'al g'vurot umi domeh lach, melech meimit um'chayeh umatzmiach y'shuah. V'ne'eman atah l'hachayot hakol. Baruch atah Adonai, m'chayeih hakol.
+
+You are forever mighty, Adonai. You give life to all; great is Your power to save. You cause the wind to blow and the rain to fall. You sustain the living with kindness and give life to all with great compassion. You support the falling, heal the sick, free the captive, and keep faith with those who sleep in the dust. Who is like You, Source of mighty acts? Who resembles You, Sovereign who brings death and life and causes salvation to flourish? You are faithful to give life to all. Blessed are You, Adonai, who gives life to all.
+
+## Kedushah
+
+נְקַדֵּשׁ אֶת שִׁמְךָ בָּעוֹלָם, כְּשֵׁם שֶׁמַּקְדִּישִׁים אוֹתוֹ בִּשְׁמֵי מָרוֹם, כַּכָּתוּב עַל יַד נְבִיאֶךָ: וְקָרָא זֶה אֶל זֶה וְאָמַר:
+
+קָדוֹשׁ, קָדוֹשׁ, קָדוֹשׁ יְיָ צְבָאוֹת, מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ.
+
+לְעֻמָּתָם בָּרוּךְ יֹאמֵרוּ:
+
+בָּרוּךְ כְּבוֹד יְיָ מִמְּקוֹמוֹ.
+
+וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר:
+
+יִמְלֹךְ יְיָ לְעוֹלָם, אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר, הַלְלוּיָהּ.
+
+N'kadeish et shimcha ba'olam, k'shem shemakdishim oto bishmei marom, kakatuv al yad n'vi'echa: v'kara zeh el zeh v'amar:
+
+Kadosh, kadosh, kadosh Adonai tz'vaot, m'lo chol ha'aretz k'vodo.
+
+L'umatam baruch yomeiru:
+
+Baruch k'vod Adonai mim'komo.
+
+Uv'divrei kodsh'cha katuv leimor:
+
+Yimloch Adonai l'olam, Elohayich Tziyon l'dor vador, hal'luyah.
+
+We sanctify Your name in the world, as it is sanctified in the heavens above, as it is written by Your prophet: And they called to one another and said:
+
+Holy, holy, holy is Adonai of hosts; the whole earth is filled with God's glory.
+
+Those facing them answer with praise:
+
+Blessed is the glory of Adonai from its place.
+
+And in Your holy words it is written:
+
+Adonai will reign forever, your God, O Zion, from generation to generation. Halleluyah.
+
+## Sim Shalom and Oseh Shalom
+
+שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, חֵן וָחֶסֶד וְרַחֲמִים, עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּךָ. בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד בְּאוֹר פָּנֶיךָ, כִּי בְאוֹר פָּנֶיךָ נָתַתָּ לָּנוּ, יְיָ אֱלֹהֵינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶסֶד, וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶךָ. בָּרוּךְ אַתָּה יְיָ, הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.
+
+עֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ, וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+
+Sim shalom tovah uv'rachah, chein vachesed v'rachamim, aleinu v'al kol Yisrael amecha. Bar'cheinu Avinu kulanu k'echad b'or panecha, ki v'or panecha natata lanu, Adonai Eloheinu, Torat chayim v'ahavat chesed, utz'dakah uv'rachah v'rachamim v'chayim v'shalom. V'tov b'einecha l'vareich et am'cha Yisrael b'chol eit uv'chol sha'ah bishlomecha. Baruch atah Adonai, ham'vareich et amo Yisrael bashalom.
+
+Oseh shalom bimromav, hu ya'aseh shalom aleinu, v'al kol Yisrael, v'imru amen.
+
+Grant peace, goodness, and blessing, grace, kindness, and compassion to us and to all Israel, Your people. Bless us, our Creator, all of us as one, with the light of Your presence, for by that light You have given us, Adonai our God, a Torah of life and a love of kindness, justice, blessing, compassion, life, and peace. May it be good in Your eyes to bless Your people Israel at every time and in every hour with Your peace. Blessed are You, Adonai, who blesses Your people Israel with peace.
+
+May the One who makes peace in the heavens make peace for us and for all Israel, and let us say: Amen.
+
+## Opening the Ark
+
+וַיְהִי בִּנְסֹעַ הָאָרֹן וַיֹּאמֶר מֹשֶׁה: קוּמָה יְיָ וְיָפֻצוּ אֹיְבֶיךָ, וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶיךָ.
+
+כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה, וּדְבַר יְיָ מִירוּשָׁלָיִם.
+
+בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ.
+
+Vay'hi binsoa ha'aron vayomer Moshe: Kumah Adonai v'yafutzu oyvecha, v'yanusu m'sanecha mipanecha.
+
+Ki mitziyon teitzei Torah, ud'var Adonai mirushalayim.
+
+Baruch shenatan Torah l'amo Yisrael bikdushato.
+
+Whenever the ark set out, Moses would say: Rise up, Adonai! May Your enemies be scattered, and may those who hate You flee before You.
+
+For Torah will go out from Zion, and the word of Adonai from Jerusalem.
+
+Blessed is the One who in holiness gave the Torah to the people Israel.
+
+## Shema, Echad, Gadlu
+
+שְׁמַע יִשְׂרָאֵל, יְיָ אֱלֹהֵינוּ, יְיָ אֶחָד.
+
+אֶחָד אֱלֹהֵינוּ, גָּדוֹל אֲדוֹנֵינוּ, קָדוֹשׁ שְׁמוֹ.
+
+גַּדְּלוּ לַייָ אִתִּי, וּנְרוֹמְמָה שְׁמוֹ יַחְדָּו.
+
+## Blessing before the Torah reading
+
+בָּרְכוּ אֶת יְיָ הַמְבֹרָךְ.
+
+בָּרוּךְ יְיָ הַמְבֹרָךְ לְעוֹלָם וָעֶד.
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר בָּנוּ מִכָּל הָעַמִּים וְנָתַן לָנוּ אֶת תּוֹרָתוֹ. בָּרוּךְ אַתָּה יְיָ, נוֹתֵן הַתּוֹרָה.
+
+Bar'chu et Adonai ham'vorach.
+
+Baruch Adonai ham'vorach l'olam va'ed.
+
+Baruch atah Adonai, Eloheinu melech ha'olam, asher bachar banu mikol ha'amim, v'natan lanu et Torato. Baruch atah Adonai, notein haTorah.
+
+Praise Adonai, the One who is praised.
+
+Praised be Adonai, the One who is praised, forever and ever.
+
+Blessed are You, Adonai our God, Ruler of the universe, who chose us and gave us the Torah. Blessed are You, Adonai, Giver of the Torah.
+
+## Blessing after the Torah reading
+
+בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן לָנוּ תּוֹרַת אֱמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה יְיָ, נוֹתֵן הַתּוֹרָה.
+
+Baruch atah Adonai, Eloheinu melech ha'olam, asher natan lanu Torat emet, v'chayei olam nata b'tocheinu. Baruch atah Adonai, notein haTorah.
+
+Blessed are You, Adonai our God, Ruler of the universe, who gave us a Torah of truth and planted eternal life within us. Blessed are You, Adonai, Giver of the Torah.
+
+## Leviticus 1:1 to 6
+
+א וַיִּקְרָא אֶל־מֹשֶׁה וַיְדַבֵּר יְהוָה אֵלָיו מֵאֹהֶל מוֹעֵד לֵאמֹר׃
+
+ב דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם אָדָם כִּי־יַקְרִיב מִכֶּם קָרְבָּן לַיהוָה מִן־הַבְּהֵמָה מִן־הַבָּקָר וּמִן־הַצֹּאן תַּקְרִיבוּ אֶת־קָרְבַּנְכֶם׃
+
+ג אִם־עֹלָה קָרְבָּנוֹ מִן־הַבָּקָר זָכָר תָּמִים יַקְרִיבֶנּוּ אֶל־פֶּתַח אֹהֶל מוֹעֵד יַקְרִיב אֹתוֹ לִרְצֹנוֹ לִפְנֵי יְהוָה׃
+
+ד וְסָמַךְ יָדוֹ עַל רֹאשׁ הָעֹלָה וְנִרְצָה לוֹ לְכַפֵּר עָלָיו׃
+
+ה וְשָׁחַט אֶת־בֶּן הַבָּקָר לִפְנֵי יְהוָה וְהִקְרִיבוּ בְּנֵי אַהֲרֹן הַכֹּהֲנִים אֶת־הַדָּם וְזָרְקוּ אֶת־הַדָּם עַל־הַמִּזְבֵּחַ סָבִיב אֲשֶׁר־פֶּתַח אֹהֶל מוֹעֵד׃
+
+ו וְהִפְשִׁיט אֶת־הָעֹלָה וְנִתַּח אֹתָהּ לִנְתָחֶיהָ׃
+
+## Etz Chayim (Returning the Torah)
+
+עֵץ חַיִּים הִיא לַמַּחֲזִיקִים בָּהּ, וְתֹמְכֶיהָ מְאֻשָּׁר. דְּרָכֶיהָ דַרְכֵי נֹעַם, וְכָל נְתִיבוֹתֶיהָ שָׁלוֹם. הֲשִׁיבֵנוּ יְיָ אֵלֶיךָ וְנָשׁוּבָה, חַדֵּשׁ יָמֵינוּ כְּקֶדֶם.
+
+## Aleinu
+
+עָלֵינוּ לְשַׁבֵּחַ לַאֲדוֹן הַכֹּל, לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית, שֶׁלֹּא עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת, וְלֹא שָׂמָנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה, שֶׁלֹּא שָׂם חֶלְקֵנוּ כָּהֶם, וְגֹרָלֵנוּ כְּכָל הֲמוֹנָם.
+
+וַאֲנַחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים, לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים, הַקָּדוֹשׁ בָּרוּךְ הוּא.
+
+וְנֶאֱמַר: וְהָיָה יְיָ לְמֶלֶךְ עַל כָּל הָאָרֶץ, בַּיּוֹם הַהוּא יִהְיֶה יְיָ אֶחָד וּשְׁמוֹ אֶחָד.
+
+Aleinu l'shabei'ach la'adon hakol, lateit g'dulah l'yotzeir b'reishit, shelo asanu k'goyei ha'aratzot, v'lo samanu k'mishp'chot ha'adamah, shelo sam chelkeinu kahem, v'goraleinu k'chol hamonam.
+
+Va'anachnu kor'im umishtachavim umodim, lifnei melech malchei ham'lachim, HaKadosh Baruch Hu.
+
+V'ne'emar: v'hayah Adonai l'melech al kol ha'aretz, bayom hahu yih'yeh Adonai echad ush'mo echad.
+
+It is upon us to praise the Source of all, to declare the greatness of the One who formed creation, who did not make us like the nations of the lands or set us like the families of the earth, who did not make our portion like theirs or our destiny like all of theirs.
+
+And so we bend the knee, bow, and give thanks before the Sovereign of sovereigns, the Holy One, blessed be God.
+
+And it is said: Adonai will be Sovereign over all the earth. On that day Adonai will be One, and God's name will be One.
+
+## Mourner's Kaddish
+
+יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא, בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ, וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן.
+
+יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא.
+
+יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא, לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן.
+
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא, וְחַיִּים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+
+עֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו, הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן.
+
+Yitgadal v'yitkadash sh'mei raba, b'alma di v'ra chirutei, v'yamlich malchutei b'chayeichon uv'yomeichon uv'chayei d'chol beit Yisrael, ba'agala uviz'man kariv, v'imru amen.
+
+Y'hei sh'mei raba m'varach l'alam ul'almei almaya.
+
+Yitbarach v'yishtabach v'yitpa'ar v'yitromam v'yitnasei v'yit'hadar v'yit'aleh v'yit'halal sh'mei d'kudsha, b'rich hu, l'eila min kol birchata v'shirata, tushb'chata v'nechemata, da'amiran b'alma, v'imru amen.
+
+Y'hei sh'lama raba min sh'maya, v'chayim aleinu v'al kol Yisrael, v'imru amen.
+
+Oseh shalom bimromav, hu ya'aseh shalom aleinu v'al kol Yisrael, v'imru amen.
+
+Glorified and sanctified be God's great name throughout the world that God created according to God's will. May God's sovereignty be established in your lifetime and in your days, and in the lifetime of all the house of Israel, swiftly and soon. And let us say: Amen.
+
+May God's great name be blessed forever and ever.
+
+Blessed and praised, glorified and exalted, extolled and honored, adored and lauded be the name of the Holy One, blessed be God, beyond all the blessings and songs, praises and consolations that are spoken in the world. And let us say: Amen.
+
+May there be abundant peace from heaven, and life, for us and for all Israel. And let us say: Amen.
+
+May the One who makes peace in the heavens make peace for us and for all Israel. And let us say: Amen.
+
+## Siman Tov
+
+סִימָן טוֹב וּמַזָּל טוֹב, וּמַזָּל טוֹב וְסִימָן טוֹב, יְהֵא לָנוּ, יְהֵא לָנוּ, וּלְכָל יִשְׂרָאֵל.
+
+A good sign and good luck, good luck and a good sign, may it be for us and for all Israel.
