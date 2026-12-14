@@ -385,3 +385,5 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Blessings after the Haftarah: paragraphs 4 to 6 added from Lucy's second sheet (IMG_0512).
 - Kedushah (Safta, 2026-12-13): as in Natalie's sidur, where Rabbi Lynn sang N'kadeish at the bottom of p. 12, Miranda sings N'kadeish, then Lucy and everyone chant "Kadosh, kadosh, kadosh" through "k'vodo." N'kadeish line added back to the doc.
 - Gadlu (2026-12-13): put back after Echad, as on Natalie's p. 18; heading is Shema, Echad, Gadlu again.
+- Transliteration set in bold throughout so it stands apart from the translation, as in Natalie's sidur (2026-12-13).
+- Miranda's stage directions restored under Returning the Torah, Aleinu, We Remember, and Mourner's Kaddish.

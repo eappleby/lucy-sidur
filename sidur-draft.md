@@ -29,7 +29,7 @@ Studying for my bat mitzvah has taught me that it isn't about how easy something
 
 [Draft text, revised with Lucy 2026-12-13. "My tallit is my dad's" added from Dad's note on 2026-12-13; confirm with Lucy.]
 
-My tallit is my dad's. My Safta brought it from LA the last time she visited, so I could practice with it. When we got home, she told me to try it on, and it was really itchy and scratchy. The fringes mostly remind me of knots that are annoying to get out. Safta also gave me one piece of advice: "Don't let it touch the floor." I didn't really understand why at first, but at Fig Tree I found out it's because the tallit is holy, so you treat it with respect.
+My tallit is my dad's, who first used it for his bar mitzvah. My Safta brought it from LA the last time she visited, so I could practice with it. When we got home, she told me to try it on, and it was really itchy and scratchy. The fringes mostly remind me of knots that are annoying to get out. Safta also gave me one piece of advice: "Don't let it touch the floor." I didn't really understand why at first, but at Fig Tree I found out it's because the tallit is holy, so you treat it with respect.
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
