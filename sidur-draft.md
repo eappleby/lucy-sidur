@@ -131,6 +131,12 @@ There are also a lot of homeless people in New York City. It's hard for me, beca
 
 ### Kedushah
 
+[As in Natalie's pp. 12 to 13 (Safta, 2026-12-13): Miranda sings the opening, N'kadeish; then Lucy and everyone chant "Kadosh, kadosh, kadosh Adonai tz'vaot, m'lo chol ha'aretz k'vodo."]
+
+*Sung by Miranda:* N'kadeish
+
+*Chanted by Lucy and everyone:* Kadosh, kadosh, kadosh
+
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ### Oseh Shalom
@@ -169,7 +175,7 @@ When the Torah is passed to me, I'll think about what got passed down to get her
 
 [Miranda's reading, if any]
 
-### Shema and Echad
+### Shema, Echad, Gadlu
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 

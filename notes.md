@@ -383,3 +383,5 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - We Remember: Pop Pop's mother is Carol Rogers.
 - Maftir line made clearer: Lucy says the Torah blessings, chants verses 5 and 6 again, then chants the Haftarah. Shabbat Zachor's traditional maftir is Deuteronomy 25:17 to 19; ask Miranda.
 - Blessings after the Haftarah: paragraphs 4 to 6 added from Lucy's second sheet (IMG_0512).
+- Kedushah (Safta, 2026-12-13): as in Natalie's sidur, where Rabbi Lynn sang N'kadeish at the bottom of p. 12, Miranda sings N'kadeish, then Lucy and everyone chant "Kadosh, kadosh, kadosh" through "k'vodo." N'kadeish line added back to the doc.
+- Gadlu (2026-12-13): put back after Echad, as on Natalie's p. 18; heading is Shema, Echad, Gadlu again.

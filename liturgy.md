@@ -2,7 +2,7 @@
 
 Hebrew, transliteration, and English set in the Google Doc on 2026-12-13. Where a section lists only Hebrew, the transliteration and English are the ones already in `sidur-draft.md` and the doc.
 
-Dad's edits in the Google Doc (2026-12-13) trimmed some of this: V'ahavta keeps only the first paragraph, Kedushah keeps only the Kadosh line, Sim Shalom was cut (Oseh Shalom stays), Gadlu was cut from Shema, Echad, Gadlu, and the Mi Shebeirach pages were removed. The full texts below stay for reference.
+Dad's edits in the Google Doc (2026-12-13) trimmed some of this: V'ahavta keeps only the first paragraph, Kedushah keeps N'kadeish (sung by Miranda) and the Kadosh line (chanted by Lucy and everyone), Sim Shalom was cut (Oseh Shalom stays), and the Mi Shebeirach pages were removed. The full texts below stay for reference.
 
 Sources and choices:
 
