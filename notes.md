@@ -387,3 +387,4 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Gadlu (2026-12-13): put back after Echad, as on Natalie's p. 18; heading is Shema, Echad, Gadlu again.
 - Transliteration set in bold throughout so it stands apart from the translation, as in Natalie's sidur (2026-12-13).
 - Miranda's stage directions restored under Returning the Torah, Aleinu, We Remember, and Mourner's Kaddish.
+- "About:" and "The prayer:" labels removed from the doc (2026-12-13); "From Lucy:" stays.

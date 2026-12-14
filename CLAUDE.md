@@ -18,6 +18,6 @@ Project: a sidur (prayer book) for Lucy's bat mitzvah, March 20, 2027 at 390 Soc
 - Process: interview per section, raw answers go in `notes.md`, key points go as bullets in `sidur-draft.md`. Do not write prose in Lucy's voice; the family writes it. When they dictate a page, enter it word for word, fixing only obvious transcription errors.
 - Record Lucy's words as she says them. Light cleanup only (filler words, false starts); do not rewrite her voice or add ideas she did not say.
 - Prayer wording follows Natalie's sidur (Reform wording, God's name as יְיָ) unless a section says otherwise. Hebrew is checked against Sefaria before it goes in the doc; see `liturgy.md`.
-- Lucy's text in the doc sits under a bold "From Lucy:" label. Use "From Lucy (draft):" until Lucy has reviewed that section.
+- Prayer pages have no "About:" or "The prayer:" labels: the explanation comes first, then Hebrew, bold transliteration, and plain English. Lucy's text in the doc sits under a bold "From Lucy:" label. Use "From Lucy (draft):" until Lucy has reviewed that section.
 - Never use em dashes, en dashes, or clause joining hyphens in any text.
 - Update README.md and this file after every change.
