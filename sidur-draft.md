@@ -1,6 +1,6 @@
 # Lucy's Sidur: Working Outline
 
-Outline of 2026-12-12, updated 2026-12-13. Each of Lucy's pages lists her key points as first person bullets in her voice, for the family to write from. When the family dictates final text for a page, it replaces the bullets word for word. Items in [brackets] are placeholders or instructions. Hebrew and transliteration come from Natalie's sidur unless noted. The earlier prose draft is in `archive/sidur-draft-v1-prose.md`.
+Outline of 2026-12-12, updated 2026-12-14. Each of Lucy's pages lists her key points as first person bullets in her voice, for the family to write from. When the family dictates final text for a page, it replaces the bullets word for word. Items in [brackets] are placeholders or instructions. Hebrew and transliteration come from Natalie's sidur unless noted. The earlier prose draft is in `archive/sidur-draft-v1-prose.md`.
 
 ---
 
@@ -25,6 +25,7 @@ It started to feel real when I started working with my Safta, my dad's mom. We m
 
 Studying for my bat mitzvah has taught me that it isn't about how easy something is. It's about how much effort you put in. I've been working with Safta for almost a year now, and I'm so excited for today.
 
+
 ## The Tallit
 
 [Draft text, revised with Lucy 2026-12-13. "My tallit is my dad's" added from Dad's note on 2026-12-13; confirm with Lucy.]
@@ -34,6 +35,8 @@ My tallit is my dad's, who first used it for his bar mitzvah. My Safta brought i
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ## Shehechiyanu
+
+*Lucy says her words aloud before the blessing* (Miranda, 2026-12-14)
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
@@ -97,6 +100,14 @@ If I could put words on our front door, they'd say: "Hi! Welcome in! Good to see
 
 ---
 
+## Mi Chamocha
+
+*Sung by Miranda*
+
+[Suggested by Miranda 2026-12-14; kept by Dad the same day. Set after V'ahavta, where it falls in the service. Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
+
+---
+
 ## Amidah
 
 [Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
@@ -137,16 +148,21 @@ There are also a lot of homeless people in New York City. It's hard for me, beca
 
 *Chanted by Lucy and everyone:* Kadosh, kadosh, kadosh
 
+*Sung by Miranda in response:* L'umatam baruch yomeiru, Baruch k'vod, Yimloch (restored from Natalie's p. 13 to 14 at Miranda's suggestion, 2026-12-14)
+
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-### Oseh Shalom
+### Silent Prayer
 
-[Sim Shalom cut by Dad, 2026-12-13. Hebrew, transliteration, and translation in liturgy.md]
+*Led by Miranda*
 
-[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
+[Added at Miranda's suggestion, 2026-12-14: a moment for silent prayer after the Kedushah.]
 
-Peace for the whole world is hard, because at some point everyone's going to have an argument. But I think peace can start small, with the people around you. One time Hazel wouldn't let me borrow a sweater, even though I've given her so many of mine to borrow and sometimes even keep. I was really upset, and we went to our rooms. Then she came back, and we made up.
+### V'shamru
 
+*Sung by Miranda with guitar*
+
+[Added at Miranda's suggestion, 2026-12-14, to end the Amidah. Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ---
 
@@ -216,6 +232,8 @@ About these verses: The bull is slaughtered, Aaron's sons the priests dash its b
 
 **Maftir:** Lucy says the Torah blessings and chants verses 5 and 6 again, then chants the Haftarah. [Shabbat Zachor traditionally reads Deuteronomy 25:17 to 19 as maftir; confirm with Miranda.]
 
+**Hagbah and G'lilah (lifting and dressing the Torah):** [Michael Weinberg, to confirm] (Miranda, 2026-12-14). Placed after the reading, before the Haftarah; confirm placement with Miranda.
+
 [Hebrew of each pair of verses is in the doc and liturgy.md. Translation is a plain rendering for review; replace with Miranda's preferred translation if she has one.]
 
 ### Blessing Before the Haftarah
@@ -230,23 +248,43 @@ About these verses: The bull is slaughtered, Aaron's sons the priests dash its b
 
 [From Lucy's sheets (Sidur/IMG_0510 for paragraphs 1 to 3, IMG_0512 for paragraphs 4 to 6). Hebrew, transliteration, and translation in liturgy.md]
 
+### Mi Shebeirach
+
+*Sung by Miranda*
+
+[Added back at Miranda's suggestion, 2026-12-14, before returning the Torah. Traditional prayer for healing (communal Reform form) set in the Google Doc; text and source in liturgy.md. If Miranda sings Debbie Friedman's song, swap in its words from Natalie's p. 26.]
+
 ### Returning the Torah
 
 *Sung by Miranda*
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
-### D'var Torah, Parents' Remarks, Birkat Kohanim
+### D'var Torah
 
-~ Lucy delivers a D'var Torah ~
-~ Parents' Remarks ~
-~ Miranda blesses Lucy with Birkat Kohanim ~
+*Given by Lucy*
+
+[Lucy's D'var Torah. Written with Miranda; not printed in full.]
+
+### Parents' Remarks
+
+*Given by Rachel and Evan Appleby*
+
+[Parents' remarks]
+
+### Birkat Kohanim
+
+*Miranda blesses Lucy*
+
+[Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
 ---
 
 ## Aleinu
 
 *Sung by Miranda, with everyone joining in*
+
+[Miranda meeting 2026-12-14: Lucy says the text below is "kind of like not right." Plan: Lucy speaks here about her mitzvah project instead. Decide whether to replace the printed text.]
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
@@ -277,6 +315,16 @@ May their memories always be a blessing.
 
 [Hebrew, transliteration, and translation set in the Google Doc; text in liturgy.md]
 
+## Oseh Shalom
+
+*Sung by Miranda with guitar*
+
+[Moved from the end of the Amidah to after the Kaddish at Miranda's suggestion, 2026-12-14. Hebrew, transliteration, and translation in liturgy.md]
+
+[Draft text dictated by Dad, 2026-12-13, reviewed with Lucy 2026-12-13:]
+
+Peace for the whole world is hard, because at some point everyone's going to have an argument. But I think peace can start small, with the people around you. One time Hazel wouldn't let me borrow a sweater, even though I've given her so many of mine to borrow and sometimes even keep. I was really upset, and we went to our rooms. Then she came back, and we made up.
+
 ---
 
 ## Mazel Tov, Lucy!
@@ -303,3 +351,17 @@ I don't think it's fair that some shelters have to put dogs down if nobody adopt
 Please consider donating in my honor.
 
 [QR code]
+
+---
+
+## About Miranda
+
+[New page from Dad's interview with Miranda, 2026-12-14; raw answers in notes.md section 3a. Placed as the last page (Dad, 2026-12-14). Pronouns she/her, assumed for now. These notes are set in the Google Doc as bullets until the family writes the text.]
+
+- Student Rabbi Miranda DiPaolo, second year student at Hebrew Union College (five year program).
+- Grew up in Charlotte, North Carolina: synagogue every Friday night, youth group, Hebrew school; her mom worked at the synagogue.
+- Studied journalism, moved to New York, didn't love media; her interests in history, philosophy, theology, and Judaism led her to rabbinical school.
+- Taught herself guitar at about 14; grew up in a Reform congregation where music was part of every service; music adds connection.
+- Loves singing Mi Chamocha: "Who is like you?" as a question of curiosity and uncertainty, a part of faith.
+- Favorite moment in a bat mitzvah: passing the Torah from generation to generation.
+- For guests: join in any way you can, humming or following the English. "Sing loud and sing wrong."

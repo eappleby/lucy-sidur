@@ -32,6 +32,22 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Lucy's version: (parents' section; confirm whether this stays with Mom and Dad)
 - Status: todo
 
+### 3a. About Miranda (last page)
+- Natalie's version: none (Rabbi Lynn appears only by name).
+- Interview with Miranda by Dad, 2026-12-14 (her words, lightly cleaned; transcript fixes noted in brackets):
+  - How to introduce her: "Student Rabbi Miranda DiPaolo. And you can definitely say I'm a student at Hebrew Union College." [Transcript had "DePaulo"; spelling as elsewhere in the project.]
+  - School: second year of a five year program. After ordination: "I could go right into being a senior rabbi at a small congregation or an associate rabbi. It just depends on what's available."
+  - Growing up: "I grew up in Charlotte, North Carolina, and I grew up going to synagogue every Friday night and celebrating holidays. I was very involved in youth group, Hebrew school. My mom worked at the synagogue, so I was sort of just involved by default, but I also just loved my Jewish community and the learning."
+  - Path to rabbinical school: "I went to undergrad for journalism and I moved to New York right after undergrad, and I wasn't loving being in media, but I knew I wanted to go back to school. And when I was thinking about all of my interests, history, philosophy, theology, and of course my love of Judaism, it sort of all coalesced around rabbinical school and this path."
+  - Guitar: "I started teaching myself guitar when I was probably 14, and I've never taken a lesson. I'm completely self-taught." "I grew up in a Reform congregation where music was an integral part of every service. And I think for most liberal Jews and modern American Jews, it adds connection. I think that a lot of us connect to prayer or to God or to our most spiritual selves through song and through music."
+  - Melodies for Lucy's service: "I don't know what melodies Lucy knows. I want to defer to her on all of those things," to discuss at the next meeting. "I also really love nusach, which is like the traditional chanting of things. So I'm just looking forward to hearing Lucy do all of that and to leading wherever y'all need me." [Transcript had "new stuff"; nusach fits "traditional chanting."]
+  - Favorite prayer to sing: "I do love Mi Chamocha. I think there's like so many beautiful renditions of it." The context: "it's the song of redemption, which the Israelites sang when they crossed the sea after it had parted and they were freed from slavery." "I as a strong believer in God feel that there is nothing comparable or no one comparable. So that really resonates." Asked if it's about honoring God or confidence in yourself: "I think it actually articulates the inability of humans to articulate what God is or how we understand God, because even though I believe in God, I don't claim to know God or to understand God. And I think that 'who is like you' is actually really deeply a question of profound curiosity and uncertainty, which I think is a really important part of faith." (Bears on the optional Mi Chamocha page.)
+  - What she loves about leading: "I really love B'nai Mitzvah. I think that it's a really beautiful moment for families, and I love the moment when everyone passes the Torah down from generation to generation. It's like one of my favorite things to witness in a service. It's just very touching."
+  - For guests: "Prayer doesn't have to be executed in a specific way to be effective or for people to connect to it. And so I will encourage anyone to join in any way they can, whether it's humming or a yai dai dai or following along the English. However people can, I always encourage people to sing loud and sing wrong." [Transcript had "Yad I Die"; read as the wordless "yai dai dai."]
+- Dad, 2026-12-14: the page goes at the end of the book; use she/her for now (not yet confirmed with Miranda). Interview notes set in the Google Doc as bullets.
+- Not asked yet: whether a photo is okay; whether she wants to review the page before printing.
+- Status: in progress
+
 ## Opening
 
 ### 4. The Bat Mitzvah Ceremony (p. 4)
@@ -94,6 +110,7 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Status: drafted
 
 ### 6. Shehechiyanu (p. 5)
+- Miranda meeting 2026-12-14: Lucy will say these words aloud before the blessing.
 - Natalie's version: translation, thanks for reaching this moment.
 - Lucy's version (dictated 2026-12-06, her words, lightly cleaned):
   - Who helped her get here: "Safta... because she helped me learn all my stuff." Dad added that Safta dedicated hours and sent lots of material.
@@ -231,10 +248,12 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 
 ### 16. Kedushah (pp. 12 to 14)
 - Natalie's version: lines for Natalie translating "Holy, holy, holy" and the surrounding verses; rabbi leads the Hebrew.
+- Miranda (2026-12-14): after Lucy and everyone chant Kadosh, Miranda sings the rest (L'umatam, Baruch k'vod, Yimloch, as on Natalie's pp. 13 to 14). Then a moment of silent prayer led by Miranda, then V'shamru (Miranda, guitar) to end the Amidah.
 - Lucy's version:
 - Status: todo
 
 ### 17. Peace blessing and Oseh Shalom (p. 14)
+- Moved (Miranda, 2026-12-14): Oseh Shalom now comes after the Mourner's Kaddish, sung by Miranda with guitar. Lucy's peace text moved with it.
 - Natalie's version: reading asking for peace for Israel and all people, then Oseh Shalom translation.
 - Lucy's version (dictated 2026-12-11, her words, lightly cleaned):
   - Making up after a fight: she doesn't remember fights with friends. With Hazel: "One time she wouldn't let me borrow a sweater that I wanted to borrow, even though I've given her so many of my own sweaters to borrow and sometimes even keep, and I was really upset." How it ended: "Slapping each other, going in our rooms, and then being like, 'Okay, Lucy, do you want to play again?' And I'd be like, okay." The sweater: "We just kind of forgot about it and moved on." (Family's call on the slapping detail.)
@@ -311,6 +330,7 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Status: todo
 
 ### 26. Mi Shebeirach for healing (p. 26)
+- Added back (Miranda, 2026-12-14): sung by Miranda before the Torah is returned. Dad, 2026-12-14: traditional Hebrew, transliteration, and English set in the doc (see liturgy.md). Ask Miranda whether she sings it or Debbie Friedman's song.
 - Natalie's version: Debbie Friedman song lyrics, bilingual.
 - Lucy's version:
 - Status: todo
@@ -321,19 +341,23 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Status: todo
 
 ### 28. Returning the Torah (pp. 27 to 28)
+- Hagbah and G'lilah (lifting and dressing the Torah): Miranda suggests giving this honor to someone, maybe Michael (Weinberg, to confirm). Set in the doc after the maftir, before the Haftarah; confirm placement with Miranda.
 - Natalie's version: ark opened by friends; V'zot HaTorah, Y'hal'lu, Etz Chayim with translations.
 - Lucy's version:
 - Ark openers:
 - Status: todo
 
 ### 29. D'var Torah, parents' remarks, Birkat Kohanim (p. 28)
+- D'var Torah (Miranda, 2026-12-14): Lucy writes it herself with Miranda's guidance, about 5 to 7 minutes (2.5 to 3 pages). Miranda's outline: what happens in the parsha in Lucy's words, how it relates to her, what she wants to teach everyone. Starting material: her time as her offering, generosity, and Maimonides' eight levels of tzedakah. See "Meeting with Miranda, 2026-12-14" below. The sidur keeps only the placeholder line.
 - Natalie's version: placeholders only.
 - Lucy's version: (Birkat Kohanim by Miranda)
+- Birkat Kohanim (Numbers 6:24 to 26) Hebrew, transliteration, and English set in the doc, 2026-12-14.
 - Status: todo
 
 ## Concluding prayers
 
 ### 30. Aleinu (p. 29)
+- Miranda meeting 2026-12-14: Lucy said the Aleinu draft text is "kind of like not right." Plan: at Aleinu, Lucy speaks about her mitzvah project (responsibility, giving back). Whether the printed Aleinu text changes is still to decide. A note was added to the Google Doc during the meeting under the Aleinu text: "Lucy say something about service project" (left as is).
 - Natalie's version: translation, "It is up to us to offer praises..."
 - Lucy's version (dictated 2026-12-11, her words, lightly cleaned):
   - Something she did that nobody asked her to: "One time I picked up a piece of trash at camp. Nobody asked me to do that. Every Friday they asked us to pick up pieces of trash before going to this thing, and I did it when it was Monday." Why: "I'm just like... the earth. You know, climate change."
@@ -388,3 +412,55 @@ How to use this file: Hebrew and transliteration carry over unchanged unless not
 - Transliteration set in bold throughout so it stands apart from the translation, as in Natalie's sidur (2026-12-13).
 - Miranda's stage directions restored under Returning the Torah, Aleinu, We Remember, and Mourner's Kaddish.
 - "About:" and "The prayer:" labels removed from the doc (2026-12-13); "From Lucy:" stays.
+
+## Meeting with Miranda, 2026-12-14
+
+Lucy met with Miranda and agreed to record it. Parts of the conversation may go into the sidur.
+
+Service changes Miranda suggested (all set in the outline and the Google Doc the same day):
+
+- Consider adding Mi Chamocha. Set after V'ahavta. Dad, 2026-12-14: keep it, sung by Miranda (her favorite prayer to sing; see section 3a).
+- Move Oseh Shalom to after the Mourner's Kaddish, sung by Miranda with guitar.
+- Add V'shamru at the end of the Amidah, sung by Miranda with guitar.
+- Add the Hebrew after Kadosh, kadosh, kadosh (L'umatam, Baruch k'vod, Yimloch), sung by Miranda in response to Lucy and everyone.
+- Add a moment for silent prayer after the Kedushah, led by Miranda.
+- Give someone the honor of lifting and dressing the Torah (maybe Michael).
+- Before returning the Torah, add Mi Shebeirach, sung by Miranda.
+
+Order now at the end of the Amidah: Kedushah, Silent Prayer, V'shamru.
+
+Recording excerpt (pasted by Dad 2026-12-14; partial). Miranda asked about sacrifices Lucy makes in daily life, with family or friends, including for her sister. Ties to section 22 (Torah portion: her offering is her time).
+
+- Giving to her sister: "Sometimes I help her if she needs help on something, and that's time and help."
+- Why sacrifice things like time: "I don't know how to put it." Miranda rephrased: does offering something you don't have a lot of relate to a quality you want to have, maybe kindness or caring? Answer: "Maybe generosity." (Transcript does not mark speakers; this line reads as Lucy's, and Miranda then repeated "generosity.")
+- Who she thinks of as kind, caring, generous: "Probably my parents or my sister. Not my sister. Sometimes my friends and my teachers, and, well, sometimes my teachers."
+- Miranda is giving Lucy homework (things to think about) before their next meeting in about a month. Homework still to come in the rest of the recording.
+
+Recording excerpt, part 2 (pasted by Dad 2026-12-14; transcript cuts off as Miranda asks if Lucy has questions about writing a D'var Torah):
+
+- Miranda taught Maimonides' eight levels of tzedakah (charity, righteousness, or justice), shown as a ladder, as a way to think about sacrifice alongside the Torah portion. She said it is not in the portion itself. Levels as she described them, lowest to highest: 1) giving unwillingly after being asked; 2) giving a small amount happily after being asked; 3) giving enough, or more than you have to, after being asked; 4) giving directly without being asked; 5) giving anonymously, not knowing who receives it (her example: finding a lost dog, getting it to a vet who reads the microchip, and not needing credit); levels 6 and 7 not covered in the recording; 8) helping someone become self sufficient ("teach a man to fish"). Her animal example for level 8: rescuing an animal and finding it a healthy, happy home.
+- Lucy's responses were short: "Yeah" when asked if level 1 sounds like being asked to clear the table or clean her room; "Yeah" to knowing the fish saying; "Yeah" to whether it resonates; "No, I don't think so" to having questions.
+- Miranda is putting the ladder in Lucy's own document (Miranda's working doc with Lucy, not this sidur) to refer back to.
+- D'var Torah homework: about 5 to 7 minutes, roughly 2.5 to 3 pages. Lucy should write a couple of paragraphs on these ideas (what she gives up, generosity, the levels), and add bullets or paragraphs for any other ideas or questions about her portion. Miranda said Lucy can change direction completely: "This is your day and your teaching."
+
+Recording excerpt, part 3 (pasted by Dad 2026-12-14):
+
+- Miranda explained D'var Torah: literally "a word of Torah," and also Lucy's personal Torah, whatever she gets out of her portion, not only an explanation of what happens.
+- Outline Miranda suggested: 1) What's happening in my parsha, in Lucy's words (about 30 seconds to a minute, expanding on the summary bullets); 2) How does it relate to me (a couple of examples or stories, like the ones she has been giving); 3) What do I want to teach everyone else: a lesson, a moral, or a question for people to think about. As a new Jewish adult, she gets to teach her community.
+- Lucy: "Yeah" when asked if the outline makes sense. Asked how she feels about it, she started "I think it's like, so I don't really like, so wait, okay, hold on," then asked "What's a Parsha again?" Miranda: the Torah portion, verses 1 to 6. Lucy: "Okay."
+
+Recording excerpt, part 4 (pasted by Dad 2026-12-14; end of the meeting):
+
+- D'var Torah outline as Miranda laid it out: paragraph 1, what happens in the parsha; paragraphs 2 to 4, how it relates to Lucy; paragraphs 5 to 6, what she wants to teach. Miranda moved one part to the top as "the most important part" (the transcript doesn't say which). Lucy: "Yes" to knowing school style outlines; "No, not really" to more questions. She can email or text Miranda while writing.
+- Homework: a first draft from the outline and bullets, then read it aloud to time it. 5 to 7 minutes is the target, but flexible: "If you say everything that is in your heart and it's 4 minutes long, then that's your teaching."
+- Miranda went through the sidur draft to plan when Lucy speaks and when Miranda speaks:
+  - Shehechiyanu: Lucy will say her thank you words aloud before the blessing. Lucy, reading the draft: "Hazel didn't help me at all." Asked if she wants to say it out loud: "Yeah." (Stage direction added to the doc 2026-12-14.)
+  - Lucy's Prayer: Miranda noted Lucy seemed to want to replace it; that may come after the D'var Torah work.
+  - Amidah: no talking between the prayers. They go straight through the three prayers, then come back for V'shamru. Lucy's texts on the Amidah pages stay printed, not spoken.
+  - Aleinu: Miranda suggested Lucy say a few words about responsibility as a new Jewish adult. Looking at the Aleinu draft, Lucy: "Like this?" then "this is kind of like not right." Miranda: "we can nix that," and suggested Lucy talk about her service project there instead: Aleinu is about responsibility, and here's what I did to give back to my community. Lucy: "Yeah, I like that." Left open until the project is done.
+- Lucy on the plan: "I like this all. Yeah, I think I like the order of everything, and I get everything."
+- Most excited for: "Probably the party." From the service: "I don't know."
+- Hebrew and Torah portion: "I like it, yeah." Confident: "Yeah."
+- Lucy asked whether her copy will have transliteration "because I can't read Hebrew that well." Miranda: probably up to Safta.
+  - Dad, 2026-12-14: Lucy will read her Torah portion from transliteration (her own sheet, Sidur/IMG_0507). No change to the sidur: the aliyot pages keep Hebrew and English for guests.
+

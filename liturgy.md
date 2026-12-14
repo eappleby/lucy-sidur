@@ -4,6 +4,8 @@ Hebrew, transliteration, and English set in the Google Doc on 2026-12-13. Where 
 
 Dad's edits in the Google Doc (2026-12-13) trimmed some of this: V'ahavta keeps only the first paragraph, Kedushah keeps N'kadeish (sung by Miranda) and the Kadosh line (chanted by Lucy and everyone), Sim Shalom was cut (Oseh Shalom stays), and the Mi Shebeirach pages were removed. The full texts below stay for reference.
 
+Miranda's changes (2026-12-14): the rest of the Kedushah after the Kadosh line is back in the doc, sung by Miranda in response; Oseh Shalom moved to after the Mourner's Kaddish (Miranda, guitar); V'shamru added at the end of the Amidah and Mi Chamocha added after V'ahavta (sung by Miranda), both below; a Mi Shebeirach page is back before Returning the Torah, words to come from Miranda.
+
 Sources and choices:
 
 - Hebrew prayer text checked word by word against the Metsudah siddur and Siddur Ashkenaz on Sefaria, adjusted to the Reform wording Natalie's sidur uses (Avot v'Imahot with the matriarchs, Gevurot with m'chayeih hakol). God's name is printed as יְיָ, as in Natalie's sidur.
@@ -351,3 +353,67 @@ Make us joyful, Adonai our God, with Elijah the prophet, Your servant, and with 
 For the Torah, for worship, for the prophets, and for this Shabbat day, which You, Adonai our God, have given us for holiness and rest, for honor and beauty:
 
 For all of this, Adonai our God, we thank You and bless You. May Your name be blessed by every living being, always and forever. Blessed are You, Adonai, who makes Shabbat holy.
+
+## Mi Chamocha
+
+Added 2026-12-14 at Miranda's suggestion, after V'ahavta, sung by Miranda. Natalie's sidur did not include it. The verse is Exodus 15:11, checked against Sefaria's Masoretic text, in the siddur spelling בָּאֵלִים; Shirah chadashah checked against the Metsudah siddur on Sefaria (Siddur Ashkenaz, Shabbat, Shacharit, Blessing after Shema); the last line is Exodus 15:18.
+
+מִי כָמֹכָה בָּאֵלִים יְיָ, מִי כָּמֹכָה נֶאְדָּר בַּקֹּדֶשׁ, נוֹרָא תְהִלֹּת עֹשֵׂה פֶלֶא.
+
+שִׁירָה חֲדָשָׁה שִׁבְּחוּ גְאוּלִים לְשִׁמְךָ עַל שְׂפַת הַיָּם, יַחַד כֻּלָּם הוֹדוּ וְהִמְלִיכוּ וְאָמְרוּ: יְיָ יִמְלֹךְ לְעֹלָם וָעֶד.
+
+Mi chamocha ba'eilim Adonai, mi kamocha ne'dar bakodesh, nora t'hilot oseh fele.
+
+Shirah chadashah shib'chu g'ulim l'shimcha al s'fat hayam, yachad kulam hodu v'himlichu v'am'ru: Adonai yimloch l'olam va'ed.
+
+Who is like You, Adonai, among the mighty? Who is like You, majestic in holiness, awesome in praise, doing wonders?
+
+With a new song, the people You freed praised Your name at the shore of the sea. Together they all gave thanks, proclaimed You Sovereign, and said: Adonai will reign forever and ever.
+
+## V'shamru
+
+End of the Amidah, sung by Miranda with guitar (2026-12-14). Exodus 31:16 to 17, checked against Sefaria's Masoretic text, with the siddur reading הִיא for the written הִוא.
+
+וְשָׁמְרוּ בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת, לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם.
+
+בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִיא לְעֹלָם, כִּי שֵׁשֶׁת יָמִים עָשָׂה יְיָ אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ, וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ.
+
+V'shamru v'nei Yisrael et haShabbat, la'asot et haShabbat l'dorotam b'rit olam.
+
+Beini uvein b'nei Yisrael ot hi l'olam, ki sheishet yamim asah Adonai et hashamayim v'et ha'aretz, uvayom hash'vi'i shavat vayinafash.
+
+The people of Israel shall keep Shabbat, observing Shabbat in every generation as a covenant for all time.
+
+It is a sign between Me and the people of Israel forever, for in six days Adonai made the heavens and the earth, and on the seventh day God rested and was refreshed.
+
+## Mi Shebeirach
+
+Before Returning the Torah, sung by Miranda (2026-12-14). Natalie's sidur printed Debbie Friedman's song; this is the traditional prayer for healing, in the communal form Reform congregations use: both ancestors and matriarchs, and plural ("those who are ill") in place of one named person and the pledge of tzedakah. Based on the Shabbat Mi Sheberach for the sick in Siddur Ashkenaz on Sefaria (Daat edition), keeping its Shabbat line and closing. If Miranda sings Debbie Friedman's song, its words can go on this page from Natalie's p. 26 instead.
+
+מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ וְאִמּוֹתֵינוּ, אַבְרָהָם יִצְחָק וְיַעֲקֹב, שָׂרָה רִבְקָה רָחֵל וְלֵאָה, הוּא יְבָרֵךְ וִירַפֵּא אֶת הַחוֹלִים. הַקָּדוֹשׁ בָּרוּךְ הוּא יִמָּלֵא רַחֲמִים עֲלֵיהֶם, לְהַחֲלִימָם וּלְרַפְּאֹתָם וּלְהַחֲזִיקָם וּלְהַחֲיוֹתָם, וְיִשְׁלַח לָהֶם מְהֵרָה רְפוּאָה שְׁלֵמָה, רְפוּאַת הַנֶּפֶשׁ וּרְפוּאַת הַגּוּף. שַׁבָּת הִיא מִלִּזְעֹק, וּרְפוּאָה קְרוֹבָה לָבוֹא, הַשְׁתָּא בַּעֲגָלָא וּבִזְמַן קָרִיב, וְנֹאמַר אָמֵן.
+
+Mi shebeirach avoteinu v'imoteinu, Avraham, Yitzchak, v'Yaakov, Sarah, Rivkah, Rachel, v'Leah, hu y'vareich virapei et hacholim. HaKadosh baruch hu yimalei rachamim aleihem, l'hachalimam ul'rap'otam ul'hachazikam ul'hachayotam, v'yishlach lahem m'heirah r'fuah sh'leimah, r'fuat hanefesh ur'fuat haguf. Shabbat hi miliz'ok, ur'fuah k'rovah lavo, hashta ba'agala uvizman kariv, v'nomar amen.
+
+May the One who blessed our fathers and mothers, Abraham, Isaac, and Jacob, Sarah, Rebecca, Rachel, and Leah, bless and heal those who are ill. May the Holy One, blessed be God, be filled with compassion for them, to restore them, heal them, strengthen them, and give them life. May God send them a complete healing soon, healing of spirit and healing of body. On Shabbat we do not cry out, yet may healing come soon, now, swiftly, and soon, and let us say: Amen.
+
+## Birkat Kohanim
+
+Miranda blesses Lucy after the D'var Torah and parents' remarks (set 2026-12-14). Numbers 6:24 to 26, checked against Sefaria's Masoretic text, with God's name as יְיָ.
+
+יְבָרֶכְךָ יְיָ וְיִשְׁמְרֶךָ.
+
+יָאֵר יְיָ פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ.
+
+יִשָּׂא יְיָ פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם.
+
+Y'varech'cha Adonai v'yishm'recha.
+
+Ya'eir Adonai panav eilecha vichuneka.
+
+Yisa Adonai panav eilecha v'yaseim l'cha shalom.
+
+May Adonai bless you and keep you.
+
+May Adonai's face shine upon you and be gracious to you.
+
+May Adonai's face turn toward you and give you peace.
